@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrpcService1", "GrpcService1\GrpcService1.csproj", "{B164844F-DD28-4E2E-93FD-0288AAEA755D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GrpcService1.Client", "GrpcService1.Client\GrpcService1.Client.csproj", "{DA870871-9F19-4C22-A997-15A643E17BC2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B164844F-DD28-4E2E-93FD-0288AAEA755D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B164844F-DD28-4E2E-93FD-0288AAEA755D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B164844F-DD28-4E2E-93FD-0288AAEA755D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B164844F-DD28-4E2E-93FD-0288AAEA755D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA870871-9F19-4C22-A997-15A643E17BC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA870871-9F19-4C22-A997-15A643E17BC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA870871-9F19-4C22-A997-15A643E17BC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA870871-9F19-4C22-A997-15A643E17BC2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {564B986C-0A84-4A8B-B0E8-EC32C95B8E20}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Repos\\GrpcService1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA870871-9F19-4C22-A997-15A643E17BC2}|GrpcService1.Client\\GrpcService1.Client.csproj|e:\\repos\\grpcservice1\\grpcservice1.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA870871-9F19-4C22-A997-15A643E17BC2}|GrpcService1.Client\\GrpcService1.Client.csproj|solutionrelative:grpcservice1.client\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B164844F-DD28-4E2E-93FD-0288AAEA755D}|GrpcService1\\GrpcService1.csproj|e:\\repos\\grpcservice1\\grpcservice1\\services\\getproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B164844F-DD28-4E2E-93FD-0288AAEA755D}|GrpcService1\\GrpcService1.csproj|solutionrelative:grpcservice1\\services\\getproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetProductService.cs",
+              "DocumentMoniker": "E:\\Repos\\GrpcService1\\GrpcService1\\Services\\GetProductService.cs",
+              "RelativeDocumentMoniker": "GrpcService1\\Services\\GetProductService.cs",
+              "ToolTip": "E:\\Repos\\GrpcService1\\GrpcService1\\Services\\GetProductService.cs",
+              "RelativeToolTip": "GrpcService1\\Services\\GetProductService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA7wBUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:57:13.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Repos\\GrpcService1\\GrpcService1.Client\\Program.cs",
+              "RelativeDocumentMoniker": "GrpcService1.Client\\Program.cs",
+              "ToolTip": "E:\\Repos\\GrpcService1\\GrpcService1.Client\\Program.cs",
+              "RelativeToolTip": "GrpcService1.Client\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T16:54:12.115Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
